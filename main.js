@@ -215,7 +215,7 @@
   const logoOf = { 'c#': 'csharp', ts: 'typescript', csharp: 'csharp', typescript: 'typescript', js: 'javascript', javascript: 'javascript', py: 'python', python: 'python', rust: 'rust', sql: 'sql', angular: 'angular', docker: 'docker' };
   const commands = {
     help: ['this list', () => { Object.entries(commands).forEach(([name, [about]]) => { if (about) print(name.padEnd(12) + about); }); }],
-    whoami: ['who I am', () => print('Eslam Mohamed, Software Engineer in Cairo.\nI build full stack web apps, from the database and the ASP.NET Core API to the Angular screen.\nI also build ' + $('ai-work').textContent.replace('Coding', 'coding') + '.')],
+    whoami: ['who I am', () => print('Eslam Mohamed, Software Engineer in Cairo.\nI build full stack web apps, from the database and the ASP.NET Core API to the Angular screen.\nI also build new features for open-source projects, and they become challenges that train AI models.')],
     ls: ['list the pages and projects', () => print('work/  stack/  experience/  contact/\nmiqat  talabat  freshcart  cv.pdf')],
     cd: ['go to a page, like: cd work', (arg) => { const id = arg.replace(/^[~./]+|\/$/g, ''); if (id === '' || id === 'home') leave('home'); else if (pages.includes(id)) leave(id); else print('cd: no page called ' + arg + '. Try: ' + pages.join(', ')); }],
     cat: ['read about a project, like: cat miqat', (arg) => {

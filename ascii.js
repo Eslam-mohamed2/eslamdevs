@@ -143,7 +143,7 @@
       };
       return solid((g) => { body(g); boxes(g); }, (g) => { boxes(g); g.beginPath(); g.arc(-0.5, 0.4, 0.075, 0, 7); g.fill(); });
     } },
-    rust: { color: [255, 132, 56], text: 'Rust is one of the six languages I build AI challenges in.', make: () => solid(
+    rust: { color: [255, 132, 56], text: 'Rust is one of the six languages I build new features in.', make: () => solid(
       (g) => {
         g.lineWidth = 0.2; g.beginPath(); g.arc(0, 0, 0.76, 0, 7); g.stroke();
         for (let i = 0; i < 24; i += 1) { g.save(); g.rotate((i * PI) / 12); poly(g, [[-0.075, -0.82], [0, -0.98], [0.075, -0.82]]); g.restore(); }
