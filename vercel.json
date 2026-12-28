@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/code.html", "destination": "/#work", "permanent": true },
+    { "source": "/experience.html", "destination": "/#experience", "permanent": true },
+    { "source": "/skills.html", "destination": "/#stack", "permanent": true },
+    { "source": "/contact.html", "destination": "/#contact", "permanent": true }
+  ]
+}
