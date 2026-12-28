@@ -4,6 +4,7 @@
     { "source": "/code.html", "destination": "/#work", "permanent": true },
     { "source": "/experience.html", "destination": "/#experience", "permanent": true },
     { "source": "/skills.html", "destination": "/#stack", "permanent": true },
-    { "source": "/contact.html", "destination": "/#contact", "permanent": true }
+    { "source": "/contact.html", "destination": "/#contact", "permanent": true },
+    { "source": "/cv.html", "destination": "/assets/Eslam_Mohamed_CV.pdf", "permanent": true }
   ]
 }
